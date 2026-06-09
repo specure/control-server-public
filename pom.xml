@@ -25,7 +25,7 @@
         <org.projectlombok.version>1.18.22</org.projectlombok.version>
         <sah-security.version>0.0.1-SNAPSHOT</sah-security.version>
         <com.auth0-spring-security-api.version>1.4.0</com.auth0-spring-security-api.version>
-        <apache.commons.version>3.8.1</apache.commons.version>
+        <apache.commons.version>3.18.0</apache.commons.version>
         <log4j2.version>2.16.0</log4j2.version>
         <jackson.core.version>2.13.1</jackson.core.version>
         <spring.cloud-version>2022.0.1</spring.cloud-version>
