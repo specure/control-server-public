@@ -205,7 +205,7 @@
         <dependency>
             <groupId>dnsjava</groupId>
             <artifactId>dnsjava</artifactId>
-            <version>3.3.1</version>
+            <version>3.6.0</version>
         </dependency>
         <dependency>
             <groupId>net.bytebuddy</groupId>
